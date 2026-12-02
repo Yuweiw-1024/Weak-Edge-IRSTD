@@ -1,7 +1,7 @@
 # Weak-Edge-IRSTD
 Code for “Early Joint Detail-Context Discrimination for Weak-Edge Infrared Small Target Detection”
 
-Coming soon... 
+Published in “PR 2026”
 
 
 Our pre-trained model file is available at:
